@@ -146,11 +146,10 @@ body {
       border: 1px solid #e0e0e0;
       border-radius: 12px;
       
-      // Новые параметры шрифта
       font-family: 'Lato', sans-serif;
       font-weight: 400;
       font-size: 24px;
-      line-height: 1;  // 100%
+      line-height: 1;  
       letter-spacing: 0;
       
       outline: none;
@@ -159,7 +158,7 @@ body {
 
       &::placeholder {
         color: #999;
-        font-family: 'Lato', sans-serif;  // чтобы placeholder тоже был Lato
+        font-family: 'Lato', sans-serif; 
         font-weight: 400;
         font-size: 24px;
       }
@@ -194,7 +193,7 @@ body {
   display: flex;
   gap: 10px;
   position: relative;
-  top: 368px;  // уменьшили
+  top: 368px; 
   left: 764px;
   width: 519px;
   
@@ -226,8 +225,8 @@ body {
   font-size: 14px;
   color: #6A7282;
   position: relative;
-  top: 345px;  // поднимаем выше (227 - 28)
-  left: 1370px;  // сдвигаем вправо
+  top: 345px;  
+  left: 1370px;  
   width: auto;
   white-space: nowrap;
 }
@@ -258,27 +257,26 @@ body {
       width: 24px;
       height: 24px;
       cursor: pointer;
-      accent-color: #000000;  // черный цвет чекбокса, галочка будет белой
+      accent-color: #000000; 
     }
 
     &-content {
-    width: 439px;  // 438.9727783203125px
+    width: 439px; 
     height: 28px;
     position: relative;
     opacity: 1;
-  /*   margin-right: 100px; */
 
     font-family: 'Lato', sans-serif;
     font-weight: 400;
     font-size: 24px;
-    line-height: 1;  // 100%
+    line-height: 1; 
     letter-spacing: 0;
     color: #333333;
     
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
-    flex: none;  // отключаем flex:1, так как теперь фиксированная ширина
+    flex: none; 
 
     &_complete {
       text-decoration: line-through;
@@ -293,7 +291,7 @@ body {
     button.tasks__item-change {
       width: 24px;
       height: 24px;
-      margin-left: 102px;  // толкает кнопку вправо
+      margin-left: 102px;  
       margin-right: 10px;
       padding: 0;
       border: none;
@@ -336,11 +334,11 @@ body {
       margin-left: auto;
       
       input {
-        width: 439px;  // такая же ширина как у текста задачи
-        height: 84.41px;  // такая же высота как у карточки задачи
+        width: 439px; 
+        height: 84.41px;  
         padding: 0 16px;
         border: 1px solid #e0e0e0;
-        border-radius: 12px;  // такие же скругления как у карточки
+        border-radius: 12px;  
         font-family: 'Lato', sans-serif;
         font-weight: 400;
         font-size: 24px;
@@ -351,14 +349,13 @@ body {
         
       }
       
-      // Кнопка Save в виде иконки
       .save-btn {
         width: 24px;
         height: 24px;
         margin-left: -50px;
         padding: 0;
         border: none;
-        background: url('/save-1.png') no-repeat center;  // замените на путь к вашей иконке
+        background: url('/save-1.png') no-repeat center; 
         background-size: contain;
         cursor: pointer;
         opacity: 1;
