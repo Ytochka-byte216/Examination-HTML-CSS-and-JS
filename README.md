@@ -81,6 +81,7 @@ public/
 *   `trash-1.png`
 *   `save-1.png`
 
+### Скриншот работы приложения
 
-
+![Работа приложения](public\Application.png)
 
